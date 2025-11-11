@@ -45,7 +45,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
-bot = telebot.TeleBot("7835133323:AAFppcjjQjbqMW_G8TF8elVAbroKl_dYaKU")
+bot = telebot.TeleBot("TOKEN")
 
 # Настройки прокси для Ozon
 OZON_PROXY = "http://62.205.169.74:53281" 
@@ -837,4 +837,5 @@ def handle_messages(message):
 if __name__ == '__main__':
     logger.info("Бот запущен")
     bot.polling(none_stop=True) 
+
 
